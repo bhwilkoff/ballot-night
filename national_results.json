@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-30T07:54:34.454422+00:00",
+ "asOf": "2026-11-30T21:12:09.386959+00:00",
  "status": "Unofficial results from each state's official election office",
  "source": "State election offices (see each race)",
  "items": {
@@ -14,13 +14,13 @@
     {
      "name": "Adam Gray",
      "party": "DEM",
-     "votes": 110114,
+     "votes": 110148,
      "pct": 62.8
     },
     {
      "name": "Kevin Lincoln",
      "party": "REP",
-     "votes": 65105,
+     "votes": 65111,
      "pct": 37.2
     }
    ],
@@ -37,13 +37,13 @@
     {
      "name": "Randy Villegas",
      "party": "DEM",
-     "votes": 103689,
+     "votes": 103721,
      "pct": 68.2
     },
     {
      "name": "David G. Valadao",
      "party": "REP",
-     "votes": 48371,
+     "votes": 48378,
      "pct": 31.8
     }
    ],
