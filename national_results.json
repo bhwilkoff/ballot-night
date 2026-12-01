@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-30T21:12:09.386959+00:00",
+ "asOf": "2026-12-01T10:40:33.798257+00:00",
  "status": "Unofficial results from each state's official election office",
  "source": "State election offices (see each race)",
  "items": {
@@ -9,19 +9,19 @@
    "reporting": "100% (974 of 974) precincts reporting",
    "contest": "U.S. House of Representatives District 13",
    "leader": "Adam Gray (D)",
-   "leaderPct": 62.8,
+   "leaderPct": 62.9,
    "candidates": [
     {
      "name": "Adam Gray",
      "party": "DEM",
-     "votes": 110148,
-     "pct": 62.8
+     "votes": 110254,
+     "pct": 62.9
     },
     {
      "name": "Kevin Lincoln",
      "party": "REP",
-     "votes": 65111,
-     "pct": 37.2
+     "votes": 65137,
+     "pct": 37.1
     }
    ],
    "final": false
@@ -37,13 +37,13 @@
     {
      "name": "Randy Villegas",
      "party": "DEM",
-     "votes": 103721,
+     "votes": 103961,
      "pct": 68.2
     },
     {
      "name": "David G. Valadao",
      "party": "REP",
-     "votes": 48378,
+     "votes": 48467,
      "pct": 31.8
     }
    ],
